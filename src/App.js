@@ -19,17 +19,17 @@ function App() {
     <>
       <BrowserRouter>
 
-        <Nav />
+        {/* <Nav /> */}
 
         <Routes>
 
-          <Route path='/' element={<Home />} />
-          <Route path='/contact' element={<Contact />} />
+          <Route path='/' element={<Weather />} />
+          {/* <Route path='/contact' element={<Contact />} />
           <Route path='/about' element={<About />} />
           <Route path='/practice' element={<Practice />} />
           <Route path='/theme' element={<Ld />} />
           <Route path='/bulb' element={<Make />} />
-          <Route path='/weather' element={<Weather />} />
+          <Route path='/weather' element={<Weather />} /> */}
 
     </Routes>
 
